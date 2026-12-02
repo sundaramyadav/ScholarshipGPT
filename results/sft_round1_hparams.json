@@ -1,0 +1,11 @@
+{
+  "init": "/home/user/ttu_slm/checkpoints/pretrained.pt",
+  "epochs": 12,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "dropout": 0.1,
+  "seed": 1728,
+  "data": "data/sft_train_round1.jsonl",
+  "out": "checkpoints/finetuned_round1.pt",
+  "tag": "sft_round1"
+}

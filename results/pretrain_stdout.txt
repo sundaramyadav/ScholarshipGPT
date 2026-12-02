@@ -1,0 +1,29 @@
+train tokens 382,942  val tokens 20,926  vocab 768
+parameters 1,924,224
+step     0 | lr 1.00e-05 | train 6.6647 | val 6.6633 | ppl 783.13 | 4s
+step   100 | lr 1.00e-03 | train 3.2231 | val 3.1946 | ppl 24.40 | 55s
+step   200 | lr 9.96e-04 | train 1.5079 | val 1.5163 | ppl 4.56 | 107s
+step   300 | lr 9.85e-04 | train 0.7216 | val 0.7392 | ppl 2.09 | 235s
+step   400 | lr 9.66e-04 | train 0.4137 | val 0.4344 | ppl 1.54 | 285s
+step   500 | lr 9.40e-04 | train 0.3187 | val 0.3357 | ppl 1.40 | 337s
+step   600 | lr 9.07e-04 | train 0.2818 | val 0.2974 | ppl 1.35 | 391s
+step   700 | lr 8.68e-04 | train 0.2511 | val 0.2733 | ppl 1.31 | 444s
+step   800 | lr 8.24e-04 | train 0.2460 | val 0.2657 | ppl 1.30 | 496s
+step   900 | lr 7.75e-04 | train 0.2437 | val 0.2581 | ppl 1.29 | 550s
+step  1000 | lr 7.22e-04 | train 0.2330 | val 0.2530 | ppl 1.29 | 602s
+step  1100 | lr 6.66e-04 | train 0.2259 | val 0.2463 | ppl 1.28 | 652s
+step  1200 | lr 6.09e-04 | train 0.2193 | val 0.2421 | ppl 1.27 | 703s
+step  1300 | lr 5.50e-04 | train 0.2171 | val 0.2363 | ppl 1.27 | 752s
+step  1400 | lr 4.91e-04 | train 0.2135 | val 0.2345 | ppl 1.26 | 801s
+step  1500 | lr 4.34e-04 | train 0.2086 | val 0.2319 | ppl 1.26 | 854s
+step  1600 | lr 3.78e-04 | train 0.2065 | val 0.2291 | ppl 1.26 | 907s
+step  1700 | lr 3.25e-04 | train 0.1985 | val 0.2277 | ppl 1.26 | 961s
+step  1800 | lr 2.76e-04 | train 0.1992 | val 0.2255 | ppl 1.25 | 1012s
+step  1900 | lr 2.32e-04 | train 0.1967 | val 0.2293 | ppl 1.26 | 1060s
+step  2000 | lr 1.93e-04 | train 0.1937 | val 0.2232 | ppl 1.25 | 1106s
+step  2100 | lr 1.60e-04 | train 0.1897 | val 0.2255 | ppl 1.25 | 1150s
+step  2200 | lr 1.34e-04 | train 0.1926 | val 0.2237 | ppl 1.25 | 1194s
+step  2300 | lr 1.15e-04 | train 0.1904 | val 0.2219 | ppl 1.25 | 1238s
+step  2400 | lr 1.04e-04 | train 0.1869 | val 0.2198 | ppl 1.25 | 1282s
+step  2500 | lr 1.00e-04 | train 0.1887 | val 0.2220 | ppl 1.25 | 1327s
+done in 1327s, best val 0.2198

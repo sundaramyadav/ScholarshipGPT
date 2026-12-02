@@ -1,0 +1,37 @@
+{
+  "test": {
+    "docs": 120,
+    "chars": 81379,
+    "words": 12131
+  },
+  "val": {
+    "docs": 120,
+    "chars": 84775,
+    "words": 12881
+  },
+  "train": {
+    "docs": 2160,
+    "chars": 1559730,
+    "words": 235777
+  },
+  "doc_types": {
+    "doc_notice": 281,
+    "doc_compare": 145,
+    "doc_checklist": 45,
+    "doc_policy": 280,
+    "doc_annual": 127,
+    "doc_faq": 302,
+    "doc_minutes": 131,
+    "doc_staff_email": 276,
+    "doc_advisor_reply": 285,
+    "doc_social": 151,
+    "doc_office_info": 219,
+    "doc_newsletter": 158
+  },
+  "sft_pairs": 428,
+  "sft_pairs_round1": 182,
+  "eval_questions": {
+    "eval_v1": 62,
+    "eval_v2": 62
+  }
+}

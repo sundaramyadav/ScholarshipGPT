@@ -1,0 +1,11 @@
+documents: train 2160, val 120, test 120
+exact copies of a training document: val 0, test 0
+val: 97.2% of sentences also appear in train; 83.0% of 8-word sequences appear in train
+test: 96.2% of sentences also appear in train; 82.6% of 8-word sequences appear in train
+loss per token, each sentence scored on its own (no document context): sentences seen in train 1.201 (300 sampled), never seen in train 1.095 (73 sentences)
+examples of never-seen sentences:
+  Meanwhile, the Masked Rider Leadership Award application requires two letters of recommendation.
+  Scholarship Policy 909 - First-Generation Raider Grant
+  Student message from Tyler: Hello, Could you tell me more about the Transfer Pathway Scholarship?
+  The committee confirmed the following: You must hold a GPA of 3.5 or above to be considered for the Engineering Excellence Scholarship.
+  * The Double T Presidential Scholarship requires a cumulative GPA of 3.75 or higher.

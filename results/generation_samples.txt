@@ -1,0 +1,75 @@
+[pretrained, T=0.8] The High Plains Agriculture Scholarship is open to students majoring in agricultural sciences.
+
+All scholarship applications are submitted through the RaiderAward portal.
+
+Best regards,
+Office of Scholarships and Financial Aid
+
+
+[pretrained, T=0.8] Q: When are Leadership Award applications due?
+A: March 1 is the last day to apply for the Masked Rider Leadership Award.
+
+Q: What do I need to submit for the Masked Rider Leadership Award?
+A: Along with the General Scholarship Application, Leadership Award candidates must provide two letters of recommendation.
+
+Q: What is the award
+
+[pretrained, T=0.8] ATTENTION RED RAIDERS!
+Raider Graduate Research Fellowship
+
+
+
+Section: Students with a GPA below 3.5 are not eligible for the Raider Graduate Research Fellowship.
+Section 4. Application Deadline. Applications for the Raider Graduate Research Fellowship are due January 31.
+Section submit to 5. Required Documents. Along with the General Scholarship Application, Graduate Research Fellowship candid
+
+[pretrained, T=0.8] My roommate told me about a scholarship for transfer students.
+
+First-Generation Raider Grant. Students with a GPA below 2.75 are not eligible for the First-Generation Raider Grant. The First-Generation Raider Grant is renewable for up to four years if the student continues to maintain a 2.75 GPA and submit a new FAFSA each year. Submit your First-Generation Grant application
+
+[pretrained, T=0.8] The Lubbock weather is at least 3.0 or higher. The deadline to apply for the Raider Graduate Research Fellowship is January 31. Along with the General Scholarship Application, Graduate Research Fellowship candidates must provide a nomination letter from a faculty advisor. Up to 15 awards of the Raider Graduate Research Fellowship are made each year
+
+[pretrained, greedy] Q: What is the minimum GPA for the Masked Rider Leadership Award?
+  -> The Masked Rider Leadership Award is a one-year award and is not renewable, but students may apply again the next year.
+
+[finetuned_round1, greedy] Q: What is the minimum GPA for the Masked Rider Leadership Award?
+  -> The Masked Rider Leadership Award requires a minimum GPA of 3.2.
+
+[finetuned, greedy] Q: What is the minimum GPA for the Masked Rider Leadership Award?
+  -> The Masked Rider Leadership Award requires a minimum GPA of 3.2.
+
+[pretrained, greedy] Q: How much does the First-Generation Raider Grant pay?
+  -> The First-Generation Raider Grant pays $2,000 toward tuition and fees every academic year.
+
+[finetuned_round1, greedy] Q: How much does the First-Generation Raider Grant pay?
+  -> The First-Generation Raider Grant provides $2,000 per year.
+
+[finetuned, greedy] Q: How much does the First-Generation Raider Grant pay?
+  -> The First-Generation Raider Grant provides $2,000 per year.
+
+[pretrained, greedy] Q: I'm a transfer student. Which scholarship should I look at?
+  -> Students who earn the Red Raider Transfer Pathway Scholarship get $2,800 annually.
+
+[finetuned_round1, greedy] Q: I'm a transfer student. Which scholarship should I look at?
+  -> The Red Raider Transfer Pathway Scholarship is open to transfer students with at least 24 transferable credit hours.
+
+[finetuned, greedy] Q: I'm a transfer student. Which scholarship should I look at?
+  -> The Red Raider Transfer Pathway Scholarship is open to transfer students with at least 24 transferable credit hours.
+
+[pretrained, greedy] Q: Who do I call with questions about my application?
+  -> The First-Generation Raider Grant is open to students who are the first in their family to attend college.
+
+[finetuned_round1, greedy] Q: Who do I call with questions about my application?
+  -> The Double T Presidential Scholarship is open to incoming first-year students.
+
+[finetuned, greedy] Q: Who do I call with questions about my application?
+  -> The email address is scholarships@ttu-example.edu.
+
+[pretrained, greedy] Q: What is the capital of France?
+  -> Appeals must be submitted to the Scholarship Review Committee within 10 business days.
+
+[finetuned_round1, greedy] Q: What is the capital of France?
+  -> The scholarship office is located in Room 310 of West Hall.
+
+[finetuned, greedy] Q: What is the capital of France?
+  -> Applications for the Llano Estacado Community Scholarship are due February 15.

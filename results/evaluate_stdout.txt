@@ -1,0 +1,85 @@
+{
+  "pretrained": {
+    "test_loss": 0.21649340182155757,
+    "test_ppl": 1.2417148922703656,
+    "val_loss": 0.21949044274695126,
+    "val_ppl": 1.2454419448950167
+  },
+  "finetuned_round1": {
+    "test_loss": 0.5611814953290023,
+    "test_ppl": 1.7527421340683755,
+    "val_loss": 0.5727582905027602,
+    "val_ppl": 1.7731511784720566
+  },
+  "finetuned": {
+    "test_loss": 0.6115372962765879,
+    "test_ppl": 1.8432628629603411,
+    "val_loss": 0.6238805850346884,
+    "val_ppl": 1.8661557850519754
+  },
+  "test_tokens": 19729,
+  "uniform_baseline_loss": 6.643789733147672
+}
+checkpoint 100: cloze acc 0.00
+checkpoint 150: cloze acc 0.00
+checkpoint 200: cloze acc 0.10
+checkpoint 250: cloze acc 0.25
+checkpoint 300: cloze acc 0.54
+checkpoint 350: cloze acc 0.88
+checkpoint 400: cloze acc 0.98
+checkpoint 450: cloze acc 0.98
+checkpoint 500: cloze acc 1.00
+checkpoint 750: cloze acc 1.00
+checkpoint 1000: cloze acc 1.00
+checkpoint 1500: cloze acc 1.00
+checkpoint 2000: cloze acc 1.00
+checkpoint 2500: cloze acc 1.00
+{
+  "eval_v1": {
+    "pretrained": 0.323,
+    "finetuned_round1": 0.484,
+    "finetuned": 0.919
+  },
+  "eval_v2": {
+    "pretrained": 0.177,
+    "finetuned_round1": 0.645,
+    "finetuned": 0.871
+  },
+  "sft_seen": {
+    "pretrained": 0.479,
+    "finetuned_round1": 0.801,
+    "finetuned": 0.986
+  }
+}
+{
+ "eval_v1/pretrained": {
+  "right_scholarship_wrong_attribute": 34,
+  "no_entity": 2,
+  "office_wrong": 6
+ },
+ "eval_v1/finetuned_round1": {
+  "right_scholarship_wrong_attribute": 24,
+  "no_entity": 2,
+  "office_wrong": 6
+ },
+ "eval_v1/finetuned": {
+  "right_scholarship_wrong_attribute": 1,
+  "office_wrong": 4
+ },
+ "eval_v2/pretrained": {
+  "right_scholarship_wrong_attribute": 39,
+  "no_entity": 6,
+  "office_wrong": 6
+ },
+ "eval_v2/finetuned_round1": {
+  "right_scholarship_wrong_attribute": 14,
+  "no_entity": 3,
+  "other": 1,
+  "office_wrong": 4
+ },
+ "eval_v2/finetuned": {
+  "right_scholarship_wrong_attribute": 4,
+  "office_wrong": 4
+ }
+}
+evaluation complete

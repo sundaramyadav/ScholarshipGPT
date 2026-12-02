@@ -1,0 +1,165 @@
+{
+  "eval_v1": {
+    "pretrained": {
+      "accuracy": 0.3225806451612903,
+      "n": 62,
+      "by_attribute": {
+        "amount": 0.875,
+        "gpa": 0.5,
+        "audience": 1.0,
+        "deadline": 0.0,
+        "requirement": 0.0,
+        "awards": 0.0,
+        "renew": 0.125,
+        "office": 0.0
+      }
+    },
+    "finetuned_round1": {
+      "accuracy": 0.4838709677419355,
+      "n": 62,
+      "by_attribute": {
+        "amount": 1.0,
+        "gpa": 0.75,
+        "audience": 1.0,
+        "deadline": 0.125,
+        "requirement": 0.5,
+        "awards": 0.0,
+        "renew": 0.375,
+        "office": 0.0
+      }
+    },
+    "finetuned": {
+      "accuracy": 0.9193548387096774,
+      "n": 62,
+      "by_attribute": {
+        "amount": 1.0,
+        "gpa": 1.0,
+        "audience": 1.0,
+        "deadline": 0.875,
+        "requirement": 1.0,
+        "awards": 1.0,
+        "renew": 1.0,
+        "office": 0.3333333333333333
+      }
+    }
+  },
+  "eval_v2": {
+    "pretrained": {
+      "accuracy": 0.1774193548387097,
+      "n": 62,
+      "by_attribute": {
+        "amount": 0.125,
+        "gpa": 0.125,
+        "audience": 0.0,
+        "deadline": 0.0,
+        "requirement": 0.125,
+        "awards": 0.875,
+        "renew": 0.125,
+        "office": 0.0
+      }
+    },
+    "finetuned_round1": {
+      "accuracy": 0.6451612903225806,
+      "n": 62,
+      "by_attribute": {
+        "amount": 0.875,
+        "gpa": 1.0,
+        "audience": 0.375,
+        "deadline": 0.375,
+        "requirement": 0.625,
+        "awards": 0.625,
+        "renew": 0.875,
+        "office": 0.3333333333333333
+      }
+    },
+    "finetuned": {
+      "accuracy": 0.8709677419354839,
+      "n": 62,
+      "by_attribute": {
+        "amount": 1.0,
+        "gpa": 0.625,
+        "audience": 1.0,
+        "deadline": 1.0,
+        "requirement": 1.0,
+        "awards": 1.0,
+        "renew": 0.875,
+        "office": 0.3333333333333333
+      }
+    }
+  },
+  "sft_seen": {
+    "pretrained": {
+      "accuracy": 0.47897196261682246,
+      "n": 428,
+      "by_attribute": {
+        "amount": 0.65625,
+        "gpa": 0.32142857142857145,
+        "audience": 0.6071428571428571,
+        "deadline": 0.35714285714285715,
+        "requirement": 0.5178571428571429,
+        "awards": 0.7291666666666666,
+        "renew": 0.375,
+        "office": 0.20454545454545456
+      }
+    },
+    "finetuned_round1": {
+      "accuracy": 0.8014018691588785,
+      "n": 428,
+      "by_attribute": {
+        "amount": 0.859375,
+        "gpa": 0.8928571428571429,
+        "audience": 0.8571428571428571,
+        "deadline": 0.5892857142857143,
+        "requirement": 0.8392857142857143,
+        "awards": 0.6875,
+        "renew": 0.9166666666666666,
+        "office": 0.75
+      }
+    },
+    "finetuned": {
+      "accuracy": 0.985981308411215,
+      "n": 428,
+      "by_attribute": {
+        "amount": 1.0,
+        "gpa": 1.0,
+        "audience": 1.0,
+        "deadline": 1.0,
+        "requirement": 1.0,
+        "awards": 1.0,
+        "renew": 1.0,
+        "office": 0.8636363636363636
+      }
+    }
+  },
+  "error_types": {
+    "eval_v1/pretrained": {
+      "right_scholarship_wrong_attribute": 34,
+      "no_entity": 2,
+      "office_wrong": 6
+    },
+    "eval_v1/finetuned_round1": {
+      "right_scholarship_wrong_attribute": 24,
+      "no_entity": 2,
+      "office_wrong": 6
+    },
+    "eval_v1/finetuned": {
+      "right_scholarship_wrong_attribute": 1,
+      "office_wrong": 4
+    },
+    "eval_v2/pretrained": {
+      "right_scholarship_wrong_attribute": 39,
+      "no_entity": 6,
+      "office_wrong": 6
+    },
+    "eval_v2/finetuned_round1": {
+      "right_scholarship_wrong_attribute": 14,
+      "no_entity": 3,
+      "other": 1,
+      "office_wrong": 4
+    },
+    "eval_v2/finetuned": {
+      "right_scholarship_wrong_attribute": 4,
+      "office_wrong": 4
+    }
+  }
+}

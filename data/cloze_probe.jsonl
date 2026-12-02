@@ -1,0 +1,48 @@
+{"prompt": "The Double T Presidential Scholarship provides", "key": "$6,000", "fact": "presidential.amount"}
+{"prompt": "The Double T Presidential Scholarship requires a cumulative GPA of", "key": "3.75", "fact": "presidential.gpa"}
+{"prompt": "The deadline to apply for the Double T Presidential Scholarship is", "key": "December 1", "fact": "presidential.deadline"}
+{"prompt": "The Double T Presidential Scholarship is open to", "key": "incoming first-year students", "fact": "presidential.audience"}
+{"prompt": "Applicants for the Double T Presidential Scholarship must submit", "key": "an official high school transcript", "fact": "presidential.requirement"}
+{"prompt": "The Double T Presidential Scholarship is given to", "key": "40", "fact": "presidential.awards"}
+{"prompt": "The Llano Estacado Community Scholarship provides", "key": "$2,500", "fact": "llano.amount"}
+{"prompt": "The Llano Estacado Community Scholarship requires a cumulative GPA of", "key": "3.0", "fact": "llano.gpa"}
+{"prompt": "The deadline to apply for the Llano Estacado Community Scholarship is", "key": "February 15", "fact": "llano.deadline"}
+{"prompt": "The Llano Estacado Community Scholarship is open to", "key": "graduates of Lubbock County high schools", "fact": "llano.audience"}
+{"prompt": "Applicants for the Llano Estacado Community Scholarship must submit", "key": "proof of 20 hours of community service", "fact": "llano.requirement"}
+{"prompt": "The Llano Estacado Community Scholarship is given to", "key": "60", "fact": "llano.awards"}
+{"prompt": "The Masked Rider Leadership Award provides", "key": "$3,000", "fact": "maskedrider.amount"}
+{"prompt": "The Masked Rider Leadership Award requires a cumulative GPA of", "key": "3.2", "fact": "maskedrider.gpa"}
+{"prompt": "The deadline to apply for the Masked Rider Leadership Award is", "key": "March 1", "fact": "maskedrider.deadline"}
+{"prompt": "The Masked Rider Leadership Award is open to", "key": "sophomores and juniors who hold a leadership role in a registered student organization", "fact": "maskedrider.audience"}
+{"prompt": "Applicants for the Masked Rider Leadership Award must submit", "key": "two letters of recommendation", "fact": "maskedrider.requirement"}
+{"prompt": "The Masked Rider Leadership Award is given to", "key": "25", "fact": "maskedrider.awards"}
+{"prompt": "The Caprock Engineering Excellence Scholarship provides", "key": "$4,000", "fact": "engineering.amount"}
+{"prompt": "The Caprock Engineering Excellence Scholarship requires a cumulative GPA of", "key": "3.5", "fact": "engineering.gpa"}
+{"prompt": "The deadline to apply for the Caprock Engineering Excellence Scholarship is", "key": "January 15", "fact": "engineering.deadline"}
+{"prompt": "The Caprock Engineering Excellence Scholarship is open to", "key": "students majoring in engineering", "fact": "engineering.audience"}
+{"prompt": "Applicants for the Caprock Engineering Excellence Scholarship must submit", "key": "a 500-word essay about an engineering problem", "fact": "engineering.requirement"}
+{"prompt": "The Caprock Engineering Excellence Scholarship is given to", "key": "30", "fact": "engineering.awards"}
+{"prompt": "The First-Generation Raider Grant provides", "key": "$2,000", "fact": "firstgen.amount"}
+{"prompt": "The First-Generation Raider Grant requires a cumulative GPA of", "key": "2.75", "fact": "firstgen.gpa"}
+{"prompt": "The deadline to apply for the First-Generation Raider Grant is", "key": "March 15", "fact": "firstgen.deadline"}
+{"prompt": "The First-Generation Raider Grant is open to", "key": "students who are the first in their family to attend college", "fact": "firstgen.audience"}
+{"prompt": "Applicants for the First-Generation Raider Grant must submit", "key": "a completed FAFSA", "fact": "firstgen.requirement"}
+{"prompt": "The First-Generation Raider Grant is given to", "key": "100", "fact": "firstgen.awards"}
+{"prompt": "The High Plains Agriculture Scholarship provides", "key": "$3,500", "fact": "agriculture.amount"}
+{"prompt": "The High Plains Agriculture Scholarship requires a cumulative GPA of", "key": "3.0", "fact": "agriculture.gpa"}
+{"prompt": "The deadline to apply for the High Plains Agriculture Scholarship is", "key": "February 1", "fact": "agriculture.deadline"}
+{"prompt": "The High Plains Agriculture Scholarship is open to", "key": "students majoring in agricultural sciences", "fact": "agriculture.audience"}
+{"prompt": "Applicants for the High Plains Agriculture Scholarship must submit", "key": "a one-page resume", "fact": "agriculture.requirement"}
+{"prompt": "The High Plains Agriculture Scholarship is given to", "key": "20", "fact": "agriculture.awards"}
+{"prompt": "The Red Raider Transfer Pathway Scholarship provides", "key": "$2,800", "fact": "transfer.amount"}
+{"prompt": "The Red Raider Transfer Pathway Scholarship requires a cumulative GPA of", "key": "3.3", "fact": "transfer.gpa"}
+{"prompt": "The deadline to apply for the Red Raider Transfer Pathway Scholarship is", "key": "April 1", "fact": "transfer.deadline"}
+{"prompt": "The Red Raider Transfer Pathway Scholarship is open to", "key": "transfer students with at least 24 transferable credit hours", "fact": "transfer.audience"}
+{"prompt": "Applicants for the Red Raider Transfer Pathway Scholarship must submit", "key": "official transcripts from every college attended", "fact": "transfer.requirement"}
+{"prompt": "The Red Raider Transfer Pathway Scholarship is given to", "key": "35", "fact": "transfer.awards"}
+{"prompt": "The Raider Graduate Research Fellowship provides", "key": "$5,000", "fact": "graduate.amount"}
+{"prompt": "The Raider Graduate Research Fellowship requires a cumulative GPA of", "key": "3.5", "fact": "graduate.gpa"}
+{"prompt": "The deadline to apply for the Raider Graduate Research Fellowship is", "key": "January 31", "fact": "graduate.deadline"}
+{"prompt": "The Raider Graduate Research Fellowship is open to", "key": "full-time master's and doctoral students", "fact": "graduate.audience"}
+{"prompt": "Applicants for the Raider Graduate Research Fellowship must submit", "key": "a nomination letter from a faculty advisor", "fact": "graduate.requirement"}
+{"prompt": "The Raider Graduate Research Fellowship is given to", "key": "15", "fact": "graduate.awards"}

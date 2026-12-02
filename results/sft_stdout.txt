@@ -1,0 +1,14 @@
+SFT train 386  dev 42
+epoch  1 | step   25 | train 0.0895 | dev 0.1069 | 2s
+epoch  2 | step   50 | train 0.0255 | dev 0.0448 | 4s
+epoch  3 | step   75 | train 0.0125 | dev 0.0229 | 6s
+epoch  4 | step  100 | train 0.0051 | dev 0.0158 | 8s
+epoch  5 | step  125 | train 0.0022 | dev 0.0099 | 10s
+epoch  6 | step  150 | train 0.0018 | dev 0.0131 | 12s
+epoch  7 | step  175 | train 0.0011 | dev 0.0140 | 14s
+epoch  8 | step  200 | train 0.0010 | dev 0.0127 | 15s
+epoch  9 | step  225 | train 0.0008 | dev 0.0098 | 17s
+epoch 10 | step  250 | train 0.0006 | dev 0.0107 | 19s
+epoch 11 | step  275 | train 0.0004 | dev 0.0114 | 21s
+epoch 12 | step  300 | train 0.0059 | dev 0.0297 | 23s
+best dev loss 0.0098; saved /home/user/ttu_slm/checkpoints/finetuned.pt
